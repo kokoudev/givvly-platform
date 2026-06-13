@@ -1,0 +1,44 @@
+-- SQL Command to create admin user
+-- Run this in your MySQL database
+
+-- First, check if admin user already exists
+SELECT * FROM users WHERE email = 'admin@givvly.com';
+
+-- If no admin exists, insert a new admin user
+-- Note: You need to generate a proper bcrypt hash for the password
+-- For now, we'll use a placeholder hash - you should update this with a real hash
+
+INSERT INTO users (
+  id,
+  email,
+  password_hash,
+  first_name,
+  last_name,
+  role,
+  is_active,
+  email_verified,
+  email_verified_at,
+  has_local_password,
+  is_premium,
+  kyc_status,
+  created_at,
+  updated_at
+) VALUES (
+  UUID(),
+  'admin@givvly.com',
+  '$2a$10$placeholder_hash_replace_with_real_bcrypt_hash',
+  'Admin',
+  'Givvly',
+  'ADMIN',
+  TRUE,
+  TRUE,
+  NOW(),
+  TRUE,
+  TRUE,
+  'VERIFIED',
+  NOW(),
+  NOW()
+);
+
+-- To generate a proper bcrypt hash, you can use Node.js:
+-- node -e "const bcrypt = require('bcrypt'); console.log(bcrypt.hashSync('Admin@2024!', 10));"

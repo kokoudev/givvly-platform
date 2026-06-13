@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Test Proxy</title>
+</head>
+<body>
+    <h1>Test Proxy Admin API</h1>
+    <button onclick="testDashboard()">Test Dashboard</button>
+    <button onclick="testUsers()">Test Users</button>
+    <button onclick="testKYC()">Test KYC</button>
+    <div id="result"></div>
+
+    <script>
+        async function testDashboard() {
+            try {
+                const response = await fetch('/api/v1/admin/dashboard', {
+                    headers: {
+                        'Authorization': 'Bearer test-token'
+                    }
+                });
+                const data = await response.json();
+                document.getElementById('result').innerHTML = `
+                    <h3>Dashboard</h3>
+                    <p>Status: ${response.status}</p>
+                    <pre>${JSON.stringify(data, null, 2)}</pre>
+                `;
+            } catch (error) {
+                document.getElementById('result').innerHTML = `<p>Error: ${error.message}</p>`;
+            }
+        }
+
+        async function testUsers() {
+            try {
+                const response = await fetch('/api/v1/admin/users', {
+                    headers: {
+                        'Authorization': 'Bearer test-token'
+                    }
+                });
+                const data = await response.json();
+                document.getElementById('result').innerHTML = `
+                    <h3>Users</h3>
+                    <p>Status: ${response.status}</p>
+                    <pre>${JSON.stringify(data, null, 2)}</pre>
+                `;
+            } catch (error) {
+                document.getElementById('result').innerHTML = `<p>Error: ${error.message}</p>`;
+            }
+        }
+
+        async function testKYC() {
+            try {
+                const response = await fetch('/api/v1/admin/kyc/pending', {
+                    headers: {
+                        'Authorization': 'Bearer test-token'
+                    }
+                });
+                const data = await response.json();
+                document.getElementById('result').innerHTML = `
+                    <h3>KYC Pending</h3>
+                    <p>Status: ${response.status}</p>
+                    <pre>${JSON.stringify(data, null, 2)}</pre>
+                `;
+            } catch (error) {
+                document.getElementById('result').innerHTML = `<p>Error: ${error.message}</p>`;
+            }
+        }
+    </script>
+</body>
+</html>

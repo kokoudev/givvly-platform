@@ -1,0 +1,11 @@
+{"level":"WARN","timestamp":"2026-06-07T12:23:48.977Z","msg":"[ads] No auth token available"}
+{"level":"WARN","timestamp":"2026-06-07T12:23:48.984Z","msg":"[freebuff-session] No auth token; skipping waiting-room admission"}
+{"level":"DEBUG","timestamp":"2026-06-07T12:23:53.273Z","data":{"fingerprintType":"enhanced_cli","fingerprintId":"enhanced-nZGTOdG-wcx..."},"msg":"Enhanced CLI fingerprint generated successfully"}
+{"level":"ERROR","timestamp":"2026-06-07T12:23:54.344Z","data":{"error":"Unable to connect. Is the computer able to access the url? (POST http://localhost:3002/api/auth/cli/code)"},"msg":"Failed to get login URL"}
+{"level":"ERROR","timestamp":"2026-06-07T12:24:00.881Z","data":{"error":"Unable to connect. Is the computer able to access the url? (POST http://localhost:3002/api/auth/cli/code)"},"msg":"Failed to get login URL"}
+{"level":"ERROR","timestamp":"2026-06-07T12:24:02.924Z","data":{"error":"Unable to connect. Is the computer able to access the url? (POST http://localhost:3002/api/auth/cli/code)"},"msg":"Failed to get login URL"}
+{"level":"ERROR","timestamp":"2026-06-07T12:26:40.162Z","data":{"error":"Unable to connect. Is the computer able to access the url? (POST http://localhost:3002/api/auth/cli/code)"},"msg":"Failed to get login URL"}
+{"level":"WARN","timestamp":"2026-06-07T12:28:48.481Z","msg":"[ads] No auth token available"}
+{"level":"WARN","timestamp":"2026-06-07T12:28:48.484Z","msg":"[freebuff-session] No auth token; skipping waiting-room admission"}
+{"level":"DEBUG","timestamp":"2026-06-07T12:28:52.577Z","data":{"fingerprintType":"enhanced_cli","fingerprintId":"enhanced-nZGTOdG-wcx..."},"msg":"Enhanced CLI fingerprint generated successfully"}
+{"level":"ERROR","timestamp":"2026-06-07T12:29:00.962Z","data":{"error":"Unable to connect. Is the computer able to access the url? (POST http://localhost:3002/api/auth/cli/code)"},"msg":"Failed to get login URL"}

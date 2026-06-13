@@ -1,0 +1,108 @@
+# ============================================
+# NODE MODULES (never commit)
+# ============================================
+node_modules/
+**/node_modules/
+
+# ============================================
+# BUILD OUTPUTS
+# ============================================
+dist/
+build/
+.temp/
+.output/
+**/.output/
+**/dist/
+app.config.timestamp_*.js
+apps/frontend/app.config.timestamp_*.js
+
+# ============================================
+# ENVIRONMENT VARIABLES (NEVER COMMIT SECRETS)
+# ============================================
+.env
+.env.local
+.env.development
+.env.production
+.env.test
+.env.staging
+**/.env
+**/.env.local
+**/.env.development
+**/.env.production
+**/.env.test
+
+# ============================================
+# FIREBASE & GOOGLE CREDENTIALS (NEVER COMMIT)
+# ============================================
+*-firebase-adminsdk-*.json
+*-service-account-*.json
+firebase-admin*.json
+google-credentials*.json
+serviceAccount*.json
+givvly-firebase-adminsdk-fbsvc-f2a7d08843.json
+
+# ============================================
+# LOGS
+# ============================================
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+server_run.log
+logs/
+**/*.log
+
+# ============================================
+# IDE & EDITOR
+# ============================================
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+*.swo
+
+# ============================================
+# OS
+# ============================================
+.DS_Store
+.DS_Store?
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# ============================================
+# DATABASE & UPLOADS
+# ============================================
+*.sqlite
+*.sqlite3
+/uploads/
+/public/uploads/
+**/uploads/
+
+# ============================================
+# TESTING & COVERAGE
+# ============================================
+/coverage/
+/.nyc_output
+**/.nyc_output
+**/coverage/
+
+# ============================================
+# MISC
+# ============================================
+.cache/
+.tmp/
+*.tmp
+*.bak
+*.backup
+*~
+.turbo/
+
+# ============================================
+# PNPM / PACKAGE MANAGERS
+# ============================================
+.pnpm-store/

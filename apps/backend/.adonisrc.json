@@ -1,0 +1,40 @@
+{
+  "name": "givvly-backend",
+  "typescript": {
+    "enabled": true
+  },
+  "hooks": {
+    "commands": [],
+    "http": [],
+    "lodash": []
+  },
+  "metaFiles": {
+    "app": [
+      "app/**/*.txt",
+      "app/**/*.md"
+    ],
+    "config": [
+      "config/**/*.txt",
+      "config/**/*.md"
+    ],
+    "database": [
+      "database/**/*.txt",
+      "database/**/*.md"
+    ]
+  },
+  "plugins": [
+    "@adonisjs/core",
+    "@adonisjs/lucid",
+    "@adonisjs/repl",
+    "@adonisjs/auth",
+    "@adonisjs/bouncer",
+    "@adonisjs/validator",
+    "@adonisjs/mail",
+    "@adonisjs/cors"
+  ],
+  "preloads": [
+    "~/start/app",
+    "~/start/routes",
+    "~/start/kernel"
+  ]
+}

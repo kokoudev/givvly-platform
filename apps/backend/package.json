@@ -1,0 +1,52 @@
+{
+  "name": "givvly-backend",
+  "version": "0.1.0",
+  "private": true,
+  "description": "GIVVLY Crowdfunding Platform Backend",
+  "type": "module",
+  "scripts": {
+    "dev": "node ace.ts serve --watch",
+    "build": "node ace.ts build",
+    "start": "node build/server.js",
+    "migrate": "node ace.ts migration:run",
+    "migrate:fresh": "node ace.ts migration:fresh"
+  },
+  "imports": {
+    "#controllers/*": "./app/Controllers/*.js",
+    "#exceptions/*": "./app/Exceptions/*.js",
+    "#models/*": "./app/Models/*.js",
+    "#mails/*": "./app/Mail/*.js",
+    "#services/*": "./app/Services/*.js",
+    "#listeners/*": "./app/Listeners/*.js",
+    "#events/*": "./app/Events/*.js",
+    "#middleware/*": "./app/Middleware/*.js",
+    "#validators/*": "./app/Validators/*.js",
+    "#providers/*": "./providers/*.js",
+    "#policies/*": "./app/Policies/*.js",
+    "#abilities/*": "./app/Abilities/*.js",
+    "#database/*": "./database/*.js",
+    "#start/*": "./start/*.js",
+    "#tests/*": "./tests/*.js",
+    "#config/*": "./config/*.js"
+  },
+  "dependencies": {
+    "@adonisjs/auth": "9.2.0",
+    "@adonisjs/core": "6.3.0",
+    "@adonisjs/cors": "2.2.0",
+    "@adonisjs/hash": "9.0.0",
+    "@adonisjs/limiter": "^3.0.1",
+    "@adonisjs/lucid": "21.0.0",
+    "@adonisjs/mail": "9.1.0",
+    "axios": "^1.6.0",
+    "bcrypt": "^6.0.0",
+    "dotenv": "^16.3.0",
+    "luxon": "3.5.0",
+    "mysql2": "3.9.0",
+    "reflect-metadata": "0.2.2"
+  },
+  "devDependencies": {
+    "@types/luxon": "3.4.0",
+    "@types/node": "22.0.0",
+    "typescript": "^5.5.0"
+  }
+}
